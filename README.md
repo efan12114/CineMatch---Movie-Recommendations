@@ -43,17 +43,7 @@ A premium movie discovery platform built with React, Express, and Tailwind CSS.
 
 This app is configured for deployment on platforms like Netlify or Cloud Run.
 
-### Netlify Deployment
-
-1. Connect your GitHub repository to Netlify.
-2. Set the build command to `npm run build`.
-3. Set the publish directory to `dist`.
-4. Add your `TMDB_API_KEY` to the Netlify environment variables.
-
-## Git Workflow
-
-1. `git init`
-2. `git add .`
-3. `git commit -m "feat: initial movie recommendation app setup"`
-4. `git remote add origin https://github.com/USERNAME/REPO_NAME.git`
-5. `git push -u origin main`
+### Netlify Deployment link
+   ```bash
+https://movie-recommendations-cinematch.netlify.app/
+   ```
